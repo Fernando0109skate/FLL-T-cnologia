@@ -23,6 +23,7 @@ header img {
   margin-top: 20px;
   padding: 30px;
   margin-left: 20;
+  
 }
 
 .menu a {
@@ -185,6 +186,7 @@ footer p {
     flex-direction:row;
     justify-content:space-between;
     padding:20px 60px;
+    
   }
 
   .menu{
